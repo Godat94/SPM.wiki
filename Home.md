@@ -77,6 +77,8 @@ After successfully logging in to the application the user will land on the file 
 
 From the file manager page a user has several options to proceed:
 
+![File Manager](https://github.com/Godat94/SPM/blob/master/Screenshots/File%20manager.png) _Figure 5: File Manager_ 
+
 ### 1. Search Model / Existing Model
 If a user searches a specific model he has the chance to find it faster by searching by the models name. This function comes in very handy if a user have saved or imported many different models. Without sorting the files , the manager shows always the newest model in a decreasing order.
 
@@ -86,7 +88,15 @@ By clicking on _Upload File_ the user is redirected to a new page where he has t
 ![Upload File](https://github.com/Godat94/SPM/blob/master/Screenshots/Upload%20file.png) _Figure 7: Upload File_
 
 ### 3. New File / Create Model
-By clicking on _New File_ the user is redirected to the modeler. From there a new model can be created and saved  afterwards. The explanation of how the modeler works can be found in chapter XXX of this documentation..
+By clicking on _New File_ the user is redirected to the modeler. From there a new model can be created and saved  afterwards. The explanation of how the modeler works can be found in chapter XXX of this documentation.
+
+![New File](https://github.com/Godat94/SPM/blob/master/Screenshots/Modeler%20plain.png)_Figure 8: New File_
+
+### 4. View Model
+
+### 5. Edit Model
+
+### 6. Delete Model
 
 
 
