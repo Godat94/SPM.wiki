@@ -13,13 +13,13 @@ Justinus Dijkstra, justinus.dijkstra@students.fhnw.ch
 
 Yannick Godat, yannick.godat@students.fhnw.ch 
 
-## Project Background
+# Project Background
 
-## Architecture
+# Architecture
 
-## Features / Walkthrough
+# Features / Walkthrough
 
-### Login Screen
+## Login Screen
 
 
 ![Login Screen](https://github.com/Godat94/SPM/blob/master/Screenshots/Login.png)
@@ -52,11 +52,29 @@ The username is needed to log in. Every username has to be unique.
 * _Password & Confrim Password:_
 Every username has a corresponding password. The password needs to be confirmed on a second line to prevent typos.
 
-#### 2. Login / Existing User
+### 2. Login / Existing User
 As soon as a user has signed up, he is able to login to our application by using his username and the corresponding password
 
-#### 3. Reset Password / Existing User
-If a registered user cannot remember his password, he has the chance to reset it by clicking on _"Forgot Password"_. He than has to insert his mail address
+### 3. Reset Password / Existing User
+
+![Recovery](https://github.com/Godat94/SPM/blob/master/Screenshots/Password%20Recovery.png) _(Figure 3)_
+
+If a registered user cannot remember his password, he has the chance to reset it by clicking on _Forgot Password_. After inserting his mail address he will receive a message with a link where he can reset the password (see figure XX).
+
+![Recovery mail](https://github.com/Godat94/SPM/blob/master/Screenshots/Mail%20recovery.png)
+ _(Figure 4)_
+
+## File Manager
+
+After successfully logging in to the application the user will land on the file manager page, where he gets an overview over all the models he has created or imported so far. On a first glance the user can see the name of the models, the creation date as well as the last modification date. 
+
+From the file manager page a user has several options to proceed:
+
+### 1. Search Model / Existing Model
+If a user searches a specific model he has the chance to find it faster by searching by the models name. This function comes in very handy if a user have saved or imported many different models. Without sorting the files , the manager shows always the newest model in a decreasing order.
+
+### 2. Upload File / Import Model
+
 
 
 
