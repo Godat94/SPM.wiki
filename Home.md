@@ -15,6 +15,8 @@ Yannick Godat, yannick.godat@students.fhnw.ch
 
 # Project Background
 
+The GroupSwitzerland application was developed as a students project where the agile software development framework SCRUM needed to be applied. The following documentation is only explaining the functions of the developed application and does not discuss the project management results.
+
 # Architecture
 
 # Features
@@ -26,16 +28,11 @@ Yannick Godat, yannick.godat@students.fhnw.ch
 
 ## Login Screen
 
+As soon as a user opens the link to the application he will land on the login screen. From there he has three different options to proceed.
 
 ![Login Screen](https://github.com/Godat94/SPM/blob/master/Screenshots/Login.png)
 
-
-As soon as a user opens the link to the application he will land on the login screen. From there he has three different options to proceed.
-
 #### 1. Sign Up / New User
-
-![Sign Up](https://github.com/Godat94/SPM/blob/master/Screenshots/Sign%20Up.png)
-
 
 To sign up in the GroupSwitzerland the following user information are needed:
 
@@ -57,52 +54,76 @@ The username is needed to log in. Every username has to be unique.
 * _Password & Confrim Password:_
 Every username has a corresponding password. The password needs to be confirmed on a second line to prevent typos.
 
+![Sign Up](https://github.com/Godat94/SPM/blob/master/Screenshots/Sign%20Up.png)
+
 ### 2. Login / Existing User
-As soon as a user has signed up, he is able to login to our application by using his username and the corresponding password
+As soon as a user has signed up, he is able to login to our application by using his username and the corresponding password.
 
 ### 3. Reset Password / Existing User
 
-![Recovery](https://github.com/Godat94/SPM/blob/master/Screenshots/Password%20Recovery.png) _(Figure 3)_
+![Recovery](https://github.com/Godat94/SPM/blob/master/Screenshots/Password%20Recovery.png) 
 
-If a registered user cannot remember his password, he has the chance to reset it by clicking on _Forgot Password_. After inserting his mail address he will receive a message with a link where he can reset the password (see figure XX).
+If a registered user cannot remember his password, he has the chance to reset it by clicking on _Forgot Password_. After inserting his mail address he will receive a message with a link where he can reset the password.
 
 ![Recovery mail](https://github.com/Godat94/SPM/blob/master/Screenshots/Mail%20recovery.png)
- _(Figure 4)_
 
 ## File Manager
-
-
 
 After successfully logging in to the application the user will land on the file manager page, where he gets an overview over all the models he has created or imported so far. On a first glance the user can see the name of the models, the creation date as well as the last modification date. 
 
 From the file manager page a user has several options to proceed:
 
-![File Manager](https://github.com/Godat94/SPM/blob/master/Screenshots/File%20manager.png) _Figure 5: File Manager_ 
+![File Manager](https://github.com/Godat94/SPM/blob/master/Screenshots/File%20manager.png) 
 
 ### 1. Search Model / Existing Model
 If a user searches a specific model he has the chance to find it faster by searching by the models name. This function comes in very handy if a user have saved or imported many different models. Without sorting the files , the manager shows always the newest model in a decreasing order.
 
 ### 2. Upload File / Import Model
-By clicking on _Upload File_ the user is redirected to a new page where he has the possibility to import an existing model directly from his local computer to the application (See Figure 7). The file manager only supports bpmn-files therefore only these files can be uploaded.
+By clicking on _Upload File_ the user is redirected to a new page where he has the possibility to import an existing model directly from his local computer to the application. The file manager only supports bpmn-files therefore only these files can be uploaded.
 
-![Upload File](https://github.com/Godat94/SPM/blob/master/Screenshots/Upload%20file.png) _Figure 7: Upload File_
+![Upload File](https://github.com/Godat94/SPM/blob/master/Screenshots/Upload%20file.png) 
 
 ### 3. New File / Create Model
 By clicking on _New File_ the user is redirected to the modeler. From there a new model can be created and saved  afterwards. The explanation of how the modeler works can be found in chapter XXX of this documentation.
 
-![New File](https://github.com/Godat94/SPM/blob/master/Screenshots/Modeler%20plain.png)_Figure 8: New File_
-
+![New File](https://github.com/Godat94/SPM/blob/master/Screenshots/Modeler%20plain.png)
 ### 4. View Model
+By clicking on _View_ the corresponding model is opened in a new tab of the web browser. This function only serves as a preview of the model so it can not be modified directly through the "view"-function. 
+
+![View Model](https://github.com/Godat94/SPM/blob/master/Screenshots/View%20Model.png)
 
 ### 5. Edit Model
+By clicking on _Edit_ the corresponding model is opened in the modeler-view. This gives the opportunity to make  changes to existing models and save them afterwards.
+
+![Edit Model](https://github.com/Godat94/SPM/blob/master/Screenshots/Edit%20Model.png)
 
 ### 6. Delete Model
+The last function of the file manager is deleting an existing model. As soon as a model is deleted it can not be restored.
+
+## Modeler
+
+The modeler in the GroupSwitzerland application is based on the bpmn.io toolkit (https://bpmn.io/toolkit/bpmn-js). By using this toolkit a fine working BPMN-modeler which includes all necessary modelling functions was implemented. New models can be drawn very easy and quick. Compared to bpmn.io webpage there is only one small difference. In the GroupSwitzerland application models are saved directly in the database of the app and not on the local computer of the user as it was on bpmn.io. 
+By clicking _Save BPMN Diagram_ the model is directly saved in the users repository and can be found in the file manager. Every model which is saved needs to have a unique name. If there is already another model with the same name, the newly created model needs to be saved under a different name.
+
+![Save Model](https://github.com/Godat94/SPM/blob/master/Screenshots/Modeler%20save.png) 
 
 
+## Account
 
+The last function of the GroupSwitzerland application is to show user details by clicking on _Account_ in the menu bar. The first page shows exactly the data which was entered in the sign up process except the password. From there the user can change his account details or he can change his password:
 
+![User Account](https://github.com/Godat94/SPM/blob/master/Screenshots/User%20account.png)
 
+### Profile / Change Account Details
+If this information needs to be changed the user can click on the three dots and can choose _Profile_. Here the user can change all the settings and can also upload a profile picture. 
 
+![Change Account Details](https://github.com/Godat94/SPM/blob/master/Screenshots/Profile%20information.png)
+
+### Settings / Update Password
+
+By clicking _Settings_ the user can update his current password. Therefore he just needs to enter the current as well as two times the new password, again to prevent typos. As soon as the user saves his new credentials he can only log in with those.
+
+![Update Password](https://github.com/Godat94/SPM/blob/master/Screenshots/Update%20Password.png)
 
 
 
