@@ -56,14 +56,20 @@ Every username has a corresponding password. The password needs to be confirmed 
 
 ![Sign Up](https://github.com/Godat94/SPM/blob/master/Screenshots/Sign%20Up.png)
 
+By clicking on _Create Account_ the user receives a mail to the corresponding mail address. To be able to log in he needs to confirm the creation of his account by clicking on _Confirm Email_ in the mail. 
+
+![Confirmation](https://github.com/Godat94/SPM/blob/master/Screenshots/Mail%20confirmation.png)
+
 ### 2. Login / Existing User
 As soon as a user has signed up, he is able to login to our application by using his username and the corresponding password.
 
+![Login with User Credentials](https://github.com/Godat94/SPM/blob/master/Screenshots/Login%20w%20Data.png)
+
 ### 3. Reset Password / Existing User
 
-![Recovery](https://github.com/Godat94/SPM/blob/master/Screenshots/Password%20Recovery.png) 
-
 If a registered user cannot remember his password, he has the chance to reset it by clicking on _Forgot Password_. After inserting his mail address he will receive a message with a link where he can reset the password.
+
+![Recovery](https://github.com/Godat94/SPM/blob/master/Screenshots/Password%20Recovery.png) 
 
 ![Recovery mail](https://github.com/Godat94/SPM/blob/master/Screenshots/Mail%20recovery.png)
 
@@ -96,6 +102,8 @@ By clicking on _View_ the corresponding model is opened in a new tab of the web 
 By clicking on _Edit_ the corresponding model is opened in the modeler-view. This gives the opportunity to make  changes to existing models and save them afterwards.
 
 ![Edit Model](https://github.com/Godat94/SPM/blob/master/Screenshots/Edit%20Model.png)
+
+In this picture you can see, that changes were made to the model which was shown in _4. View Model_.
 
 ### 6. Delete Model
 The last function of the file manager is deleting an existing model. As soon as a model is deleted it can not be restored.
