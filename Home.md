@@ -34,26 +34,29 @@ As soon as a user opens the link to our application he will land on the login sc
 
 To sign up in the GroupSwitzerland the following user information are needed:
 
-_Email:_
-
+* _Email:_
 The email address of a user is needed to verify the account after signing up or in case the password needs to be recovered at one point.
 
-_Name & Surname_
+* _Name & Surname:_
+Needed for User identification
 
-_Date of Birth_
+* _Date of Birth:_ 
+Needed for User identification
 
-_Affiliation_
+* _Affiliation:_
+Needed for User identification
 
-_Username_
+* _Username:_
+The username is needed to log in. Every username has to be unique.
 
-_Password_
-
-_Confirm Password_
-
+* _Password & Confrim Password:_
+Every username has a corresponding password. The password needs to be confirmed on a second line to prevent typos.
 
 #### 2. Login / Existing User
+As soon as a user has signed up, he is able to login to our application by using his username and the corresponding password
 
 #### 3. Reset Password / Existing User
+If a registered user cannot remember his password, he has the chance to reset it by clicking on _"Forgot Password"_. He than has to insert his mail address
 
 
 
