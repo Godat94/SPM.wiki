@@ -1,6 +1,6 @@
 # Introduction
 
-The GroupSwitzerland application is a login based BPMN-Modeler based on bpmn.io (https://bpmn.io/toolkit/bpmn-js) with an integrated file manager. A logged in user can create, import, save, view, modify or delete models in his own repository. In the following documentation the architecture as well as the features of the application is explained. 
+The GroupSwitzerland application is a BPMN-Modeler based on bpmn.io (https://bpmn.io/toolkit/bpmn-js) with an integrated file manager which is run as an Azure WebApp. A logged in user can create, import, save, view, modify or delete models in his own repository. In the following documentation the architecture as well as the features of the application is explained. 
 The development technology of the application includes PHP and mySQL.
 
 **Authors:**
@@ -17,7 +17,12 @@ Yannick Godat, yannick.godat@students.fhnw.ch
 
 # Architecture
 
-# Features / Walkthrough
+# Features
+
+* Password recovery via mail
+* Import models
+
+# Walkthrough
 
 ## Login Screen
 
@@ -25,7 +30,7 @@ Yannick Godat, yannick.godat@students.fhnw.ch
 ![Login Screen](https://github.com/Godat94/SPM/blob/master/Screenshots/Login.png)
 
 
-As soon as a user opens the link to our application he will land on the login screen. From there he has three different options of what to do.
+As soon as a user opens the link to the application he will land on the login screen. From there he has three different options to proceed.
 
 #### 1. Sign Up / New User
 
@@ -66,6 +71,8 @@ If a registered user cannot remember his password, he has the chance to reset it
 
 ## File Manager
 
+
+
 After successfully logging in to the application the user will land on the file manager page, where he gets an overview over all the models he has created or imported so far. On a first glance the user can see the name of the models, the creation date as well as the last modification date. 
 
 From the file manager page a user has several options to proceed:
@@ -74,6 +81,13 @@ From the file manager page a user has several options to proceed:
 If a user searches a specific model he has the chance to find it faster by searching by the models name. This function comes in very handy if a user have saved or imported many different models. Without sorting the files , the manager shows always the newest model in a decreasing order.
 
 ### 2. Upload File / Import Model
+By clicking on _Upload File_ the user is redirected to a new page where he has the possibility to import an existing model directly from his local computer to the application (See Figure 7). The file manager only supports bpmn-files therefore only these files can be uploaded.
+
+![Upload File](https://github.com/Godat94/SPM/blob/master/Screenshots/Upload%20file.png) _Figure 7: Upload File_
+
+### 3. New File / Create Model
+By clicking on _New File_ the user is redirected to the modeler. From there a new model can be created and saved  afterwards. The explanation of how the modeler works can be found in chapter XXX of this documentation..
+
 
 
 
