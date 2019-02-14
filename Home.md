@@ -21,8 +21,29 @@ The GroupSwitzerland application was developed as a students project where the a
 
 # Features
 
+* Web development: PHP, HTML, JS, CSS, mySQL
+
+### User login
+
+* Email verification
+* Encrypted passwords
 * Password recovery via mail
+
+### BPMN-Modeler
+
+* bpmn.io implemented
+* Create a new model
+* Save a created model
+* Reopen a created model
+* Import a model
+
+### File Manager
+
+* Manage all created/imported bpmn-files (view, edit, delete)
 * Import models
+* Every user has his own repository
+* Search function
+
 
 # Walkthrough
 
