@@ -106,7 +106,7 @@ From the file manager page a user has several options to proceed:
 If a user searches a specific model he has the chance to find it faster by searching by the models name. This function comes in very handy if a user have saved or imported many different models. Without sorting the files , the manager shows always the newest model in a decreasing order.
 
 ### 2. Upload File / Import Model
-By clicking on _Upload File_ the user is redirected to a new page where he has the possibility to import an existing model directly from his local computer to the application. The file manager only supports bpmn-files therefore only these files can be uploaded.
+By clicking on _Upload File_ the user is redirected to a new page where he has the possibility to import an existing model directly from his local computer to the application. The file manager only supports bpmn-files therefore only these files can be uploaded. In the following example the file named "diagram.bpmn" is uploaded.
 
 ![Upload File](https://github.com/Godat94/SPM/blob/master/Screenshots/Upload%20file.png) 
 
@@ -164,9 +164,13 @@ The last function of the GroupSwitzerland application is to show user details by
 ![User Account](https://github.com/Godat94/SPM/blob/master/Screenshots/User%20account.png)
 
 ### Profile / Change Account Details
-If this information needs to be changed the user can click on the three dots and can choose _Profile_. Here the user can change all the settings and can also upload a profile picture. 
+If this information needs to be changed the user can click on the three dots and can choose _Profile_. Here the user can change all the settings and can also upload a profile picture. The following pictures shows that the username is changed from _Jack_Johnson_ to _Johnson_. The changes that are made are immediately visible in the database.
 
-![Change Account Details](https://github.com/Godat94/SPM/blob/master/Screenshots/Profile%20information.png)
+![Update User Information](https://github.com/Godat94/SPM/blob/master/Screenshots/Update%20User%20Information.png)
+
+#### Database View
+
+![DB View Update User](https://github.com/Godat94/SPM/blob/master/Screenshots/DBUpdateUser.png)
 
 ### Settings / Update Password
 
