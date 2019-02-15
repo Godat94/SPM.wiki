@@ -1,11 +1,4 @@
-```
-  ________                           _________       .__  __                      .__                     .___
- /  _____/______  ____  __ ________ /   _____/_  _  _|__|/  |_  __________________|  | _____    ____    __| _/
-/   \  __\_  __ \/  _ \|  |  \____ \\_____  \\ \/ \/ /  \   __\/ __ \_  __ \___   /  | \__  \  /    \  / __ | 
-\    \_\  \  | \(  <_> )  |  /  |_> >        \\     /|  ||  | \  ___/|  | \//    /|  |__/ __ \|   |  \/ /_/ | 
- \______  /__|   \____/|____/|   __/_______  / \/\_/ |__||__|  \___  >__|  /_____ \____(____  /___|  /\____ | 
-        \/                   |__|          \/                      \/            \/         \/     \/      \/ 
-```      
+ ![GroupSwitzerland](https://github.com/Godat94/SPM/blob/master/Screenshots/GroupSwitzerland.png) 
 
 # Introduction
 
@@ -27,6 +20,8 @@ Yannick Godat, yannick.godat@students.fhnw.ch
 The GroupSwitzerland application was developed as a students project where the agile software development framework SCRUM needed to be applied. The following documentation is only explaining the functions of the developed application and does not discuss the project management results.
 
 # Architecture
+
+![Architecture](https://github.com/Godat94/SPM/blob/master/Screenshots/Architecture.png)
 
 # Features
 
@@ -213,21 +208,3 @@ The following tools and software has been used for implementing the incident man
 | Brackets and Sublime Text| For editing the code/script we used Brackets and/or Sublime text. These are both open source text editors with good features (like auto complete) which made scripting easier for us.|
 
 
-```  
-    ___________________  _____   
- /   _____/\______   \/     \  
- \_____  \  |     ___/  \ /  \ 
- /        \ |    |  /    Y    \
-/_______  / |____|  \____|__  /
-        \/                  \/ 
-
-```
-
-```  
-_________                             .__                 ____  ______       /\  ____ ________ 
-\_   ___ \_____    _____   ___________|__| ____   ____   /_   |/  __  \     / / /_   /   __   \
-/    \  \/\__  \  /     \_/ __ \_  __ \  |/    \ /  _ \   |   |>      <    / /   |   \____    /
-\     \____/ __ \|  Y Y  \  ___/|  | \/  |   |  (  <_> )  |   /   --   \  / /    |   |  /    / 
- \______  (____  /__|_|  /\___  >__|  |__|___|  /\____/   |___\______  / / /     |___| /____/  
-        \/     \/      \/     \/              \/                     \/  \/                    
-```
