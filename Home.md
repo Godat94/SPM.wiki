@@ -21,7 +21,7 @@ The GroupSwitzerland application was developed as a students project where the a
 
 # Features
 
-* Web development: PHP, HTML, JS, CSS, mySQL
+* Web development: PHP, HTML, JS, CSS/CSS3, mySQL
 
 ### User login
 
