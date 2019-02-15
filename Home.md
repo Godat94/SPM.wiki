@@ -346,3 +346,26 @@ The following tools and software has been used for implementing the incident man
 # License
 - [Apache License, Version 2.0](https://github.com/DigiBP/digibp-archetype-camunda-boot/blob/master/LICENSE)
 - [Microsoft Azure, 19.02 Rlease](https://azure.microsoft.com/de-de/free/search/?&OCID=AID719822_SEM_UQoyzSfH&lnkd=Google_Azure_Brand&dclid=CjgKEAiA45njBRDwt-Xu16OAmWcSJAAogVGQCnbMjSQdfoavcDHHfb9rnKyhvRwRYBguEfExwk0PJ_D_BwE)
+
+# Speciality
+* In order for the bpmn Modeler to work smoothly on the Microsoft Azur(with the right configuration), a file (web.config) must be stored on the www root directory of the Azur with the following script:
+```
+<configuration>
+   <system.webServer>
+      <staticContent>
+         <remove fileExtension=".bpmn"/>
+         <mimeMap fileExtension=".bpmn" mimeType="application/bpmn+xml" />
+      </staticContent>
+   </system.webServer>
+</configuration>
+```
+
+* So that all possible people (IPs) can access the application with all possible devices, an AllowAll IP configuration was created on the MySQL database that looks like this:
+INSERT PICTURE
+
+This could not be pushed via GitHub.
+
+
+# Knowing Issues
+* The database shows a different time when the data is entered. This is because the server is somewhere in America and so the time difference is 9 hours.
+* As the email verification goes via SMTP server Google sometimes raises an alarm and blocks the extra created email address (noreply.groupswitzerland@gmail.com) for this application. This means that the password has to be changed on the account of the email if this happens. 
