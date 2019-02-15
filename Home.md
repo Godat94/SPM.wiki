@@ -77,6 +77,8 @@ https://github.com/twbs/bootstrap/blob/master/LICENSE
 * Bootstrap Grid v4.0.0-beta.2 
 https://getbootstrap.com
 
+* https://bpmn.io/toolkit/bpmn-js/
+
 # Features
 
 * Web development: PHP, HTML, JS, CSS/CSS3, mySQL
