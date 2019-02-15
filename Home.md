@@ -23,6 +23,35 @@ The GroupSwitzerland application was developed as a students project where the a
 
 ![Architecture](https://github.com/Godat94/SPM/blob/master/Screenshots/Architecture.png)
 
+Enclosed you can see the complete architecture and how the application is structured.  
+
+The whole application runs on Swisscom (Schweiz) AG Microsoft Azure Cloud. The following two services are executed on the Microsoft Azure Cloud:
+
+
+### Microsoft WebServices/WebApp
+Azure App Service is a service for hosting web applications, REST APIs, and mobile back ends. You can develop in your favorite language, be it .NET, .NET Core, Java, Ruby, Node.js, PHP, or Python. Applications run and scale with ease on both Windows and Linux-based environments. For Linux-based environments, see App Service on Linux. Für dieses Projekt haben wir uns entschieden die Windows Umgebung zu nutzen.
+ 
+### MySQL Datenbank
+Azure Database for MySQL is a relational database service in the Microsoft cloud based on the MySQL Community Edition database engine, versions 5.6 and 5.7. Azure Database for MySQL delivers:
+
+Built-in high availability with no additional cost.
+Predictable performance, using inclusive pay-as-you-go pricing.
+Scale as needed within seconds.
+Secured to protect sensitive data at-rest and in-motion.
+Automatic backups and point-in-time-restore for up to 35 days.
+Enterprise-grade security and compliance.
+
+As you can see on the picture, every team member on the local laptop/PC had the possibility to publish a code directly to GitHub via GitHub Desktop which was linked to a text editor.
+
+Through GitHub Desktop every team member can also get the current code from GitHub. That means the following functions are guaranteed:
+
+* Commit
+* Push
+* Fetch
+* Pull
+
+As soon as a new user is registered, the MySQL database on the Azure is updated. This data is also visible locally on the MySQL Workbech.  So any team member can modify the database if needed (especially for testing purposes).
+
 # Features
 
 * Web development: PHP, HTML, JS, CSS/CSS3, mySQL
