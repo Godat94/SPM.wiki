@@ -1,3 +1,12 @@
+```
+  ________                           _________       .__  __                      .__                     .___
+ /  _____/______  ____  __ ________ /   _____/_  _  _|__|/  |_  __________________|  | _____    ____    __| _/
+/   \  __\_  __ \/  _ \|  |  \____ \\_____  \\ \/ \/ /  \   __\/ __ \_  __ \___   /  | \__  \  /    \  / __ | 
+\    \_\  \  | \(  <_> )  |  /  |_> >        \\     /|  ||  | \  ___/|  | \//    /|  |__/ __ \|   |  \/ /_/ | 
+ \______  /__|   \____/|____/|   __/_______  / \/\_/ |__||__|  \___  >__|  /_____ \____(____  /___|  /\____ | 
+        \/                   |__|          \/                      \/            \/         \/     \/      \/ 
+```      
+
 # Introduction
 
 The GroupSwitzerland application is a BPMN-Modeler based on bpmn.io (https://bpmn.io/toolkit/bpmn-js) with an integrated file manager which is run as an Azure WebApp. A logged in user can create, import, save, view, modify or delete models in his own repository. In the following documentation the architecture as well as the features of the application is explained. 
@@ -188,8 +197,8 @@ By clicking _Settings_ the user can update his current password. Therefore he ju
 
 # MySQL Database
 ## MySQL Database script
-| TEST|
-
+|test |
+| -------------|
 # Tools and Software
 The following tools and software has been used for implementing the incident management process.
 
@@ -204,3 +213,21 @@ The following tools and software has been used for implementing the incident man
 | Brackets and Sublime Text| For editing the code/script we used Brackets and/or Sublime text. These are both open source text editors with good features (like auto complete) which made scripting easier for us.|
 
 
+```  
+    ___________________  _____   
+ /   _____/\______   \/     \  
+ \_____  \  |     ___/  \ /  \ 
+ /        \ |    |  /    Y    \
+/_______  / |____|  \____|__  /
+        \/                  \/ 
+
+```
+
+```  
+_________                             .__                 ____  ______       /\  ____ ________ 
+\_   ___ \_____    _____   ___________|__| ____   ____   /_   |/  __  \     / / /_   /   __   \
+/    \  \/\__  \  /     \_/ __ \_  __ \  |/    \ /  _ \   |   |>      <    / /   |   \____    /
+\     \____/ __ \|  Y Y  \  ___/|  | \/  |   |  (  <_> )  |   /   --   \  / /    |   |  /    / 
+ \______  (____  /__|_|  /\___  >__|  |__|___|  /\____/   |___\______  / / /     |___| /____/  
+        \/     \/      \/     \/              \/                     \/  \/                    
+```
