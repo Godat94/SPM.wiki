@@ -34,12 +34,12 @@ Azure App Service is a service for hosting web applications, REST APIs, and mobi
 ### MySQL Datenbank
 Azure Database for MySQL is a relational database service in the Microsoft cloud based on the MySQL Community Edition database engine, versions 5.6 and 5.7. Azure Database for MySQL delivers:
 
-Built-in high availability with no additional cost.
-Predictable performance, using inclusive pay-as-you-go pricing.
-Scale as needed within seconds.
-Secured to protect sensitive data at-rest and in-motion.
-Automatic backups and point-in-time-restore for up to 35 days.
-Enterprise-grade security and compliance.
+* Built-in high availability with no additional cost.
+* Predictable performance, using inclusive pay-as-you-go pricing.
+* Scale as needed within seconds.
+* Secured to protect sensitive data at-rest and in-motion.
+* Automatic backups and point-in-time-restore for up to 35 days.
+* Enterprise-grade security and compliance.
 
 As you can see on the picture, every team member on the local laptop/PC had the possibility to publish a code directly to GitHub via GitHub Desktop which was linked to a text editor.
 
