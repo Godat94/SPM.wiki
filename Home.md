@@ -66,11 +66,14 @@ https://github.com/PHPMailer/PHPMailer/ The PHPMailer GitHub project
 https://github.com/PHPMailer/PHPMailer/ The PHPMailer GitHub project
 
 * jQuery v3.3.1
-* Bootstrap v4.1.1
 
+* Bootstrap v4.1.1
 https://getbootstrap.com/
+
 https://github.com/twbs/bootstrap/graphs/contributors
+
 https://github.com/twbs/bootstrap/blob/master/LICENSE
+
 * Bootstrap Grid v4.0.0-beta.2 
 https://getbootstrap.com
 
