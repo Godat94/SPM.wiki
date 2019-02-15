@@ -106,9 +106,9 @@ https://getbootstrap.com
 
 # MySQL script
 The following script can be found in the database:
-|Script|
-| -------------|
-| Hier kommt script|
+
+| Tools / Softwares / Services | Description |
+| ------------- | ------------------ |
 
 # Walkthrough
 
