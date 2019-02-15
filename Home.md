@@ -110,6 +110,16 @@ By clicking on _Upload File_ the user is redirected to a new page where he has t
 
 ![Upload File](https://github.com/Godat94/SPM/blob/master/Screenshots/Upload%20file.png) 
 
+As soon as a file is uploaded it appears in our database and can be viewed and edited in the file manager on the application. 
+
+#### User View
+
+![User View Upload File](https://github.com/Godat94/SPM/blob/master/Screenshots/UploadFileManager.png)
+
+#### Database View
+
+![Database View Upload File](https://github.com/Godat94/SPM/blob/master/Screenshots/DBImportFile.png)
+
 ### 3. New File / Create Model
 By clicking on _New File_ the user is redirected to the modeler. From there a new model can be created and saved  afterwards. The explanation of how the modeler works can be found in chapter XXX of this documentation.
 
@@ -134,7 +144,17 @@ The last function of the file manager is deleting an existing model. As soon as 
 The modeler in the GroupSwitzerland application is based on the bpmn.io toolkit (https://bpmn.io/toolkit/bpmn-js). By using this toolkit a fine working BPMN-modeler which includes all necessary modelling functions was implemented. New models can be drawn very easy and quick. Compared to bpmn.io webpage there is only one small difference. In the GroupSwitzerland application models are saved directly in the database of the app and not on the local computer of the user as it was on bpmn.io. 
 By clicking _Save BPMN Diagram_ the model is directly saved in the users repository and can be found in the file manager. Every model which is saved needs to have a unique name. If there is already another model with the same name, the newly created model needs to be saved under a different name.
 
-![Save Model](https://github.com/Godat94/SPM/blob/master/Screenshots/Modeler%20save.png) 
+![Save Model](https://github.com/Godat94/SPM/blob/master/Screenshots/SaveFileName.png)
+
+As soon as the model is saved, it immediately appears in the users file manager. This shows that the application successfully communicates with the connected database.
+
+#### User view
+
+![User view new diagram](https://github.com/Godat94/SPM/blob/master/Screenshots/FileManagerNewDiagramm.png)
+
+#### Database view
+
+![Database view new file](https://github.com/Godat94/SPM/blob/master/Screenshots/DBNewFile.png)
 
 
 ## Account
