@@ -106,8 +106,8 @@ https://getbootstrap.com
 
 # MySQL script
 The following script can be found in the database:
-|test|
-
+|TEST|
+| -------------|
 
 # Walkthrough
 
