@@ -187,9 +187,10 @@ By clicking _Settings_ the user can update his current password. Therefore he ju
 ![Update Password](https://github.com/Godat94/SPM/blob/master/Screenshots/Update%20Password.png)
 
 # MySQL Database
+## MySQL Database script
+| TEST|
 
-
-## Tools and Software
+# Tools and Software
 The following tools and software has been used for implementing the incident management process.
 
 | Tools / Softwares / Services | Description |
