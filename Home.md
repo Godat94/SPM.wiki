@@ -82,7 +82,7 @@ By clicking on _Create Account_ the user receives a mail to the corresponding ma
 ![Confirmation](https://github.com/Godat94/SPM/blob/master/Screenshots/Mail%20confirmation.png)
 
 ### 2. Login / Existing User
-As soon as a user has signed up, he is able to login to our application by using his username and the corresponding password.
+As soon as a user has signed up, he is able to login to the application by using his username and the corresponding password.
 
 ![Login with User Credentials](https://github.com/Godat94/SPM/blob/master/Screenshots/Login%20w%20Data.png)
 
@@ -164,7 +164,7 @@ The last function of the GroupSwitzerland application is to show user details by
 ![User Account](https://github.com/Godat94/SPM/blob/master/Screenshots/User%20account.png)
 
 ### Profile / Change Account Details
-If this information needs to be changed the user can click on the three dots and can choose _Profile_. Here the user can change all the settings and can also upload a profile picture. The following pictures shows that the username is changed from _Jack_Johnson_ to _Johnson_. The changes that are made are immediately visible in the database.
+If the account details of a user need to be changed the user can click on the three dots and choose _Profile_. Besides uploading a profile picture he can also change his user information on this page. The following picture shows that the username is changed from _Jack_Johnson_ to _Johnson_. The changes that are made are immediately visible in the database.
 
 ![Update User Information](https://github.com/Godat94/SPM/blob/master/Screenshots/Update%20User%20Information.png)
 
