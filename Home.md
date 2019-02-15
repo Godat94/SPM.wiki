@@ -343,4 +343,7 @@ The following tools and software has been used for implementing the incident man
 | Brackets and Sublime Text| For editing the code/script we used Brackets and/or Sublime text. These are both open source text editors with good features (like auto complete) which made scripting easier for us.|
 |Kudu Services running on Azure | So we could customize certain logs on the cloud.|
 
+# License
+* 
+- [Apache License, Version 2.0](https://github.com/DigiBP/digibp-archetype-camunda-boot/blob/master/LICENSE)
 
