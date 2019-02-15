@@ -109,15 +109,10 @@ The following script can be found in the database:
 
 | Script|
 | ------------- |
-| 
-SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
+|SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
 SET AUTOCOMMIT = 0;
 START TRANSACTION;
 SET time_zone = "+00:00";
-
-
-
-
 CREATE TABLE `files` (
   `id` int(11) NOT NULL,
   `user_id` int(11) NOT NULL,
@@ -126,9 +121,6 @@ CREATE TABLE `files` (
   `modified` datetime NOT NULL,
   `status` tinyint(1) NOT NULL DEFAULT '1' COMMENT '1=Active | 0=Inactive'
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
-
-
-
 CREATE TABLE `users` (
   `id` int(11) NOT NULL,
   `first_name` varchar(100) COLLATE utf8_unicode_ci NOT NULL,
@@ -149,20 +141,12 @@ CREATE TABLE `users` (
   `modified` datetime NOT NULL,
   `status` enum('1','0') COLLATE utf8_unicode_ci NOT NULL DEFAULT '1'
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
-
-
 ALTER TABLE `files`
   ADD PRIMARY KEY (`id`);
-
-
 ALTER TABLE `users`
   ADD PRIMARY KEY (`id`);
-
-
 ALTER TABLE `files`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
-
-
 ALTER TABLE `users`
   MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
 COMMIT;|
