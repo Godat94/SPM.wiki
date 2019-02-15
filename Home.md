@@ -29,7 +29,9 @@ The whole application runs on Swisscom (Schweiz) AG Microsoft Azure Cloud. The f
 
 
 ### Microsoft WebServices/WebApp
-Azure App Service is a service for hosting web applications, REST APIs, and mobile back ends. You can develop in your favorite language, be it .NET, .NET Core, Java, Ruby, Node.js, PHP, or Python. Applications run and scale with ease on both Windows and Linux-based environments. For Linux-based environments, see App Service on Linux. Für dieses Projekt haben wir uns entschieden die Windows Umgebung zu nutzen.
+Azure App Service is a service for hosting web applications, REST APIs, and mobile back ends. You can develop in your favorite language, be it .NET, .NET Core, Java, Ruby, Node.js, PHP, or Python. Applications run and scale with ease on both Windows and Linux-based environments. For Linux-based environments, see App Service on Linux. 
+
+For our application we used the Web Service/WebApp (on Windows) which directly integrated the connection to the MySQL database. 
  
 ### MySQL Datenbank
 Azure Database for MySQL is a relational database service in the Microsoft cloud based on the MySQL Community Edition database engine, versions 5.6 and 5.7. Azure Database for MySQL delivers:
