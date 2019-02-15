@@ -56,6 +56,20 @@ Through GitHub Desktop every team member can also get the current code from GitH
 
 As soon as a new user is registered, the MySQL database on the Azure is updated. This data is also visible locally on the MySQL Workbech.  So any team member can modify the database if needed (especially for testing purposes).
 
+# Integrations, Packages & Libraries
+The following integrations, packages and libraries are used:
+
+* PHPMailer - PHP Version 5.5
+https://github.com/PHPMailer/PHPMailer/ The PHPMailer GitHub project 
+* PHPMailer - RFC821 SMTP 
+https://github.com/PHPMailer/PHPMailer/ The PHPMailer GitHub project
+* jQuery v3.3.1
+* Bootstrap v4.1.1
+https://getbootstrap.com/
+https://github.com/twbs/bootstrap/graphs/contributors
+https://github.com/twbs/bootstrap/blob/master/LICENSE
+* Bootstrap Grid v4.0.0-beta.2 https://getbootstrap.com
+
 # Features
 
 * Web development: PHP, HTML, JS, CSS/CSS3, mySQL
