@@ -262,5 +262,6 @@ The following tools and software has been used for implementing the incident man
 | GitHub| Github is used for collaboration and versioning of the programming code. We made a public GitHub account for working together in a team. The GitHub account must be public to communicate with the Microsoft Azure.|
 | GitHub Desktop| For pushing and pulling the code we used GitHub Desktop. We linked the GitHub Desktop with our text editor programs (Brackets and Sublime Text) so that we could see the changes cleanly in one program.|
 | Brackets and Sublime Text| For editing the code/script we used Brackets and/or Sublime text. These are both open source text editors with good features (like auto complete) which made scripting easier for us.|
+|Kudu Services running on Azure | So we could customize certain logs on the cloud.|
 
 
