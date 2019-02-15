@@ -106,8 +106,9 @@ https://getbootstrap.com
 
 # MySQL script
 The following script can be found in the database:
-|TEST|
+|Script|
 | -------------|
+| Hier kommt script|
 
 # Walkthrough
 
@@ -250,7 +251,7 @@ By clicking _Settings_ the user can update his current password. Therefore he ju
 
 ![Update Password](https://github.com/Godat94/SPM/blob/master/Screenshots/Update%20Password.png)
 
-| -------------|
+
 # Tools and Software
 The following tools and software has been used for implementing the incident management process.
 
