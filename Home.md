@@ -61,13 +61,13 @@ To sign up in the GroupSwitzerland the following user information are needed:
 The email address of a user is needed to verify the account after signing up or in case the password needs to be recovered at one point.
 
 * _Name & Surname:_
-Needed for User identification
+Needed for user identification
 
 * _Date of Birth:_ 
-Needed for User identification
+Needed for user identification
 
 * _Affiliation:_
-Needed for User identification
+Needed for user identification
 
 * _Username:_
 The username is needed to log in. Every username has to be unique.
@@ -88,11 +88,19 @@ As soon as a user has signed up, he is able to login to the application by using
 
 ### 3. Reset Password / Existing User
 
-If a registered user cannot remember his password, he has the chance to reset it by clicking on _Forgot Password_. After inserting his mail address he will receive a message with a link where he can reset the password.
+If a registered user cannot remember his password, he has the chance to reset it by clicking on _Forgot Password_. After inserting his mail address he will receive a mail to that mail address.
 
 ![Recovery](https://github.com/Godat94/SPM/blob/master/Screenshots/Password%20Recovery.png) 
 
+The email contains a link which has to be used to reset the password.
+
 ![Recovery mail](https://github.com/Godat94/SPM/blob/master/Screenshots/Mail%20recovery.png)
+
+After clicking on the link, a new password can be set. The password has to be insert a second time to prevent typos.
+
+![Reset Password](https://github.com/Godat94/SPM/blob/master/Screenshots/Reset%20password.png)
+
+
 
 ## File Manager
 
@@ -164,7 +172,7 @@ The last function of the GroupSwitzerland application is to show user details by
 ![User Account](https://github.com/Godat94/SPM/blob/master/Screenshots/User%20account.png)
 
 ### Profile / Change Account Details
-If the account details of a user need to be changed the user can click on the three dots and choose _Profile_. Besides uploading a profile picture he can also change his user information on this page. The following picture shows that the username is changed from _Jack_Johnson_ to _Johnson_. The changes that are made are immediately visible in the database.
+If the account details of a user need to be changed the user can click on the three dots and choose _Profile_. Besides uploading a profile picture he can also change his user information on this page. The following picture shows that the username is changed from _Jack_Johnson_ to _Johnson_. Since the username was changed the user is only able to login to the application with this new username. The changes that were made are immediately visible in the database.
 
 ![Update User Information](https://github.com/Godat94/SPM/blob/master/Screenshots/Update%20User%20Information.png)
 
