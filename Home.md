@@ -34,7 +34,7 @@ Azure App Service is a service for hosting web applications, REST APIs, and mobi
 
 For our application we used the Web Service/WebApp (on Windows) which directly integrated the connection to the MySQL database. 
  
-### MySQL Datenbank
+### MySQL Database
 Short description:
 Azure Database for MySQL is a relational database service in the Microsoft cloud based on the MySQL Community Edition database engine, versions 5.6 and 5.7. Azure Database for MySQL delivers:
 
@@ -104,7 +104,115 @@ https://getbootstrap.com
 * Every user has his own repository
 * Search function
 
-# Walkthrough
+# MySQL script
+The following script can be found in the database:
+|Skip to content
+ 
+Search or jump to…
+
+Pull requests
+Issues
+Marketplace
+Explore
+ @JaimeEstebanRamirez Sign out
+0
+0 0 JaimeEstebanRamirez/GroupSwitzerland_BPMN_Modeler
+ Code  Issues 0  Pull requests 0  Projects 0  Wiki  Insights  Settings
+GroupSwitzerland_BPMN_Modeler/SQL/bpmn_modeler.sql
+461ad4d  5 days ago
+@JaimeEstebanRamirez JaimeEstebanRamirez Update bpmn_modeler.sql
+     
+78 lines (66 sloc)  2.08 KB
+SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
+SET AUTOCOMMIT = 0;
+START TRANSACTION;
+SET time_zone = "+00:00";
+
+--
+-- Table structure for table `files`
+--
+
+CREATE TABLE `files` (
+  `id` int(11) NOT NULL,
+  `user_id` int(11) NOT NULL,
+  `name` varchar(255) COLLATE utf8_unicode_ci NOT NULL,
+  `created` datetime NOT NULL,
+  `modified` datetime NOT NULL,
+  `status` tinyint(1) NOT NULL DEFAULT '1' COMMENT '1=Active | 0=Inactive'
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `users`
+--
+
+CREATE TABLE `users` (
+  `id` int(11) NOT NULL,
+  `first_name` varchar(100) COLLATE utf8_unicode_ci NOT NULL,
+  `last_name` varchar(100) COLLATE utf8_unicode_ci NOT NULL,
+  `email` varchar(100) COLLATE utf8_unicode_ci NOT NULL,
+  `username` varchar(50) COLLATE utf8_unicode_ci NOT NULL,
+  `password` varchar(255) COLLATE utf8_unicode_ci NOT NULL,
+  `gender` enum('Male','Female') COLLATE utf8_unicode_ci NOT NULL,
+  `dob` date NOT NULL,
+  `picture` varchar(255) COLLATE utf8_unicode_ci DEFAULT NULL,
+  `address` text COLLATE utf8_unicode_ci,
+  `phone` varchar(15) COLLATE utf8_unicode_ci DEFAULT NULL,
+  `affiliation` varchar(255) COLLATE utf8_unicode_ci NOT NULL,
+  `activation_code` varchar(50) COLLATE utf8_unicode_ci NOT NULL,
+  `forgot_pass_identity` varchar(32) COLLATE utf8_unicode_ci NOT NULL,
+  `activated` enum('0','1') COLLATE utf8_unicode_ci NOT NULL DEFAULT '0',
+  `created` datetime NOT NULL,
+  `modified` datetime NOT NULL,
+  `status` enum('1','0') COLLATE utf8_unicode_ci NOT NULL DEFAULT '1'
+) ENGINE=InnoDB DEFAULT CHARSET=utf8 COLLATE=utf8_unicode_ci;
+
+--
+-- Indexes for dumped tables
+--
+
+--
+-- Indexes for table `files`
+--
+ALTER TABLE `files`
+  ADD PRIMARY KEY (`id`);
+
+--
+-- Indexes for table `users`
+--
+ALTER TABLE `users`
+  ADD PRIMARY KEY (`id`);
+
+--
+-- AUTO_INCREMENT for dumped tables
+--
+
+--
+-- AUTO_INCREMENT for table `files`
+--
+ALTER TABLE `files`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+
+--
+-- AUTO_INCREMENT for table `users`
+--
+ALTER TABLE `users`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT;
+COMMIT;
+© 2019 GitHub, Inc.
+Terms
+Privacy
+Security
+Status
+Help
+Contact GitHub
+Pricing
+API
+Training
+Blog
+About
+Press h to open a hovercard with more details.|
 
 
 # Walkthrough
@@ -248,9 +356,6 @@ By clicking _Settings_ the user can update his current password. Therefore he ju
 
 ![Update Password](https://github.com/Godat94/SPM/blob/master/Screenshots/Update%20Password.png)
 
-# MySQL Database
-## MySQL Database script
-|test |
 | -------------|
 # Tools and Software
 The following tools and software has been used for implementing the incident management process.
