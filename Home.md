@@ -197,9 +197,20 @@ Every username has a corresponding password. The password needs to be confirmed 
 
 ![Sign Up](https://github.com/Godat94/SPM/blob/master/Screenshots/Sign%20Up.png)
 
-By clicking on _Create Account_ the user receives a mail to the corresponding mail address. To be able to log in he needs to confirm the creation of his account by clicking on _Confirm Email_ in the mail. 
+By clicking on _Create Account_ the user receives a mail to the corresponding mail address. To be able to log in he needs to activate his account by clicking on _Confirm Email_ in the mail. 
 
+If the email address is not confirmed via mail a user is not able to log in to the application. This is due to a column in the database which is called _Activated_. This is a boolean column which only has the values 0 (false) and 1 (true). The value before activation via mail is always 0 but as soon as the email address is verified it turns to 1 and the user is able to log in. 
+
+##### Database before activation
+![Database before Activation](https://github.com/Godat94/SPM/blob/master/Screenshots/DBNotActivated.png)
+
+##### Verification mail
 ![Confirmation](https://github.com/Godat94/SPM/blob/master/Screenshots/Mail%20confirmation.png)
+
+After clicking on the link in the mail the value in column _Activated_ changes to 1 and the user is able to log in.
+
+##### Database after activation
+![Database activated](https://github.com/Godat94/SPM/blob/master/Screenshots/DBActivated.png) 
 
 ### 2. Login / Existing User
 As soon as a user has signed up, he is able to login to the application by using his username and the corresponding password.
