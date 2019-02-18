@@ -350,7 +350,7 @@ The following tools and software has been used for implementing the incident man
 ```
 
 * So that all possible people (IPs) can access the application with all possible devices, an AllowAll IP configuration was created on the MySQL database that looks like this:
-INSERT PICTURE
+![Allow all IP](https://github.com/Godat94/SPM/blob/master/Screenshots/AllowAllIp.png)
 
 This could not be pushed via GitHub.
 
