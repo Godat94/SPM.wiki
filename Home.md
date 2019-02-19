@@ -17,7 +17,7 @@ Yannick Godat, yannick.godat@students.fhnw.ch
 
 # Project Background
 
-The GroupSwitzerland application was developed as a students project where the agile software development framework SCRUM needed to be applied. The following documentation is only explaining the functions of the developed application and does not discuss the project management results.
+The GroupSwitzerland application was developed as a student project where the agile software development framework SCRUM needed to be applied. The following documentation only explains the functions of the developed application and does not discuss the project management results.
 
 # Architecture
 
@@ -29,10 +29,10 @@ The whole application runs on Swisscom (Schweiz) AG Microsoft Azure Cloud. The f
 
 
 ### Microsoft WebServices/WebApp
-Shorty description:
-Azure App Service is a service for hosting web applications, REST APIs, and mobile back ends. You can develop in your favorite language, be it .NET, .NET Core, Java, Ruby, Node.js, PHP, or Python. Applications run and scale with ease on both Windows and Linux-based environments. For Linux-based environments, see App Service on Linux. 
+Short description:
+Azure App Service is a service for hosting web applications, REST APIs, and mobile back ends. You can develop in your preferred language, such as: .NET, .NET Core, Java, Ruby, Node.js, PHP, or Python. Applications can be run and scaled with ease on both Windows and Linux-based environments. For Linux-based environments, see App Service on Linux. 
 
-For our application we used the Web Service/WebApp (on Windows) which directly integrated the connection to the MySQL database. 
+For our application we used the Web Service/WebApp (on Windows) which is directly integrated with the connection to the MySQL database. 
  
 ### MySQL Database
 Short description:
@@ -197,9 +197,9 @@ Every username has a corresponding password. The password needs to be confirmed 
 
 ![Sign Up](https://github.com/Godat94/SPM/blob/master/Screenshots/Sign%20Up.png)
 
-By clicking on _Create Account_ the user receives a mail to the corresponding mail address. To be able to log in he needs to activate his account by clicking on _Confirm Email_ in the mail. 
+By clicking on _Create Account_ the user receives an email to the corresponding email address. To be able to log in he needs to activate his account by clicking on _Confirm Email_ in the email. 
 
-If the email address is not confirmed via mail a user is not able to log in to the application. This is due to a column in the database which is called _Activated_. This is a boolean column which only has the values 0 (false) and 1 (true). The value before activation via mail is always 0 but as soon as the email address is verified it turns to 1 and the user is able to log in. 
+If the email address is not confirmed, a user is not able to log in to the application. This is due to a column in the database which is called _Activated_. This is a boolean column which only has the values 0 (false) and 1 (true). The value before activation via mail is always 0 but as soon as the email address is verified it turns to 1 and the user is able to log in. 
 
 ##### Database before activation
 ![Database before Activation](https://github.com/Godat94/SPM/blob/master/Screenshots/DBNotActivated.png)
@@ -219,7 +219,7 @@ As soon as a user has signed up, he is able to login to the application by using
 
 ### 3. Reset Password / Existing User
 
-If a registered user cannot remember his password, he has the chance to reset it by clicking on _Forgot Password_. After inserting his mail address he will receive a mail to that mail address.
+If a registered user cannot remember his password, he has the possibility to reset it by clicking on _Forgot Password_. After inserting his email address he will receive an email to that corresponding email address.
 
 ![Recovery](https://github.com/Godat94/SPM/blob/master/Screenshots/Password%20Recovery.png) 
 
@@ -227,7 +227,7 @@ The email contains a link which has to be used to reset the password.
 
 ![Recovery mail](https://github.com/Godat94/SPM/blob/master/Screenshots/Mail%20recovery.png)
 
-After clicking on the link, a new password can be set. The password has to be insert a second time to prevent typos.
+After clicking on the link, a new password can be set. The password needs to be inserted a second time for confirmation purposes.
 
 ![Reset Password](https://github.com/Godat94/SPM/blob/master/Screenshots/Reset%20password.png)
 
@@ -235,17 +235,17 @@ After clicking on the link, a new password can be set. The password has to be in
 
 ## File Manager
 
-After successfully logging in to the application the user will land on the file manager page, where he gets an overview over all the models he has created or imported so far. On a first glance the user can see the name of the models, the creation date as well as the last modification date. 
+After successfully logging in to the application the user lands on the file manager page, where he gets an overview over all the models he has created or imported so far. On a first glance the user can see the name of the models, the creation date as well as the last modification date. 
 
 From the file manager page a user has several options to proceed:
 
 ![File Manager](https://github.com/Godat94/SPM/blob/master/Screenshots/File%20manager.png) 
 
 ### 1. Search Model / Existing Model
-If a user searches a specific model he has the chance to find it faster by searching by the models name. This function comes in very handy if a user have saved or imported many different models. Without sorting the files , the manager shows always the newest model in a decreasing order.
+If a user searches a specific model he has the chance to find it faster by searching by the models name. This function comes in very handy if a user has saved or imported many different models. Without sorting the files, the manager always shows the newest model in a descending order.
 
 ### 2. Upload File / Import Model
-By clicking on _Upload File_ the user is redirected to a new page where he has the possibility to import an existing model directly from his local computer to the application. The file manager only supports bpmn-files therefore only these files can be uploaded. In the following example the file named "diagram.bpmn" is uploaded.
+By clicking on _Upload File_ the user is redirected to a new page where he has the possibility to import an existing model directly from his local computer to the application. The file manager only supports bpmn-files, therefore only these files can be uploaded. In the following example the file named "diagram.bpmn" is uploaded.
 
 ![Upload File](https://github.com/Godat94/SPM/blob/master/Screenshots/Upload%20file.png) 
 
@@ -269,23 +269,23 @@ By clicking on _View_ the corresponding model is opened in a new tab of the web 
 ![View Model](https://github.com/Godat94/SPM/blob/master/Screenshots/View%20Model.png)
 
 ### 5. Edit Model
-By clicking on _Edit_ the corresponding model is opened in the modeler-view. This gives the opportunity to make  changes to existing models and save them afterwards.
+By clicking on _Edit_ the corresponding model is opened in the model-viewer. This gives the opportunity to make  changes to existing models and save them afterwards.
 
 ![Edit Model](https://github.com/Godat94/SPM/blob/master/Screenshots/Edit%20Model.png)
 
-In this picture you can see, that changes were made to the model which was shown in _4. View Model_.
+In this picture you can see that changes were made to the model which was shown in _4. View Model_.
 
 ### 6. Delete Model
 The last function of the file manager is deleting an existing model. As soon as a model is deleted it can not be restored.
 
 ## Modeler
 
-The modeler in the GroupSwitzerland application is based on the bpmn.io toolkit (https://bpmn.io/toolkit/bpmn-js). By using this toolkit a fine working BPMN-modeler which includes all necessary modelling functions was implemented. New models can be drawn very easy and quick. Compared to bpmn.io webpage there is only one small difference. In the GroupSwitzerland application models are saved directly in the database of the app and not on the local computer of the user as it was on bpmn.io. 
+The modeler in the GroupSwitzerland application is based on the bpmn.io toolkit (https://bpmn.io/toolkit/bpmn-js). By using this toolkit a working BPMN-modeler, which includes all necessary modelling functions, was implemented. New models can be created easily and quickly. Compared to bpmn.io webpage, there is only one small difference. In the GroupSwitzerland application models are saved directly in the database of the app and not on the local computer of the user as it was on bpmn.io. 
 By clicking _Save BPMN Diagram_ the model is directly saved in the users repository and can be found in the file manager. Every model which is saved needs to have a unique name. If there is already another model with the same name, the newly created model needs to be saved under a different name.
 
 ![Save Model](https://github.com/Godat94/SPM/blob/master/Screenshots/SaveFileName.png)
 
-As soon as the model is saved, it immediately appears in the users file manager. This shows that the application successfully communicates with the connected database.
+As soon as the model is saved, it immediately appears in the user's file manager. This shows that the application successfully communicates with the connected database.
 
 #### User view
 
@@ -298,7 +298,7 @@ As soon as the model is saved, it immediately appears in the users file manager.
 
 ## Account
 
-The last function of the GroupSwitzerland application is to show user details by clicking on _Account_ in the menu bar. The first page shows exactly the data which was entered in the sign up process except the password. From there the user can change his account details or he can change his password:
+The last function of the GroupSwitzerland application is to show user details by clicking on _Account_ in the menu bar. The first page shows the data which was entered in the sign up process except for the password. From there the user can change his account details or he can change his password:
 
 ![User Account](https://github.com/Godat94/SPM/blob/master/Screenshots/User%20account.png)
 
@@ -313,7 +313,7 @@ If the account details of a user need to be changed the user can click on the th
 
 ### Settings / Update Password
 
-By clicking _Settings_ the user can update his current password. Therefore he just needs to enter the current as well as two times the new password, again to prevent typos. As soon as the user saves his new credentials he can only log in with those.
+By clicking _Settings_ the user can update his current password. Therefore, he just needs to enter the current as well as the new password twice, again to confirm correct entry of the password. As soon as the user saves his new credentials he can only log in with those.
 
 ![Update Password](https://github.com/Godat94/SPM/blob/master/Screenshots/Update%20Password.png)
 
@@ -355,6 +355,6 @@ The following tools and software has been used for implementing the incident man
 This could not be pushed via GitHub.
 
 
-# Knowing Issues
+# Known Issues
 * The database shows a different time when the data is entered. This is because the server is somewhere in America and so the time difference is 9 hours.
-* As the email verification goes via SMTP server Google sometimes raises an alarm and blocks the extra created email address (noreply.groupswitzerland@gmail.com) for this application. This means that the password has to be changed on the account of the email if this happens. 
+* As the email verification goes via SMTP server, Google sometimes raises an alarm and blocks the extra created email address (noreply.groupswitzerland@gmail.com) for this application. This means that the password has to be changed on the account of the email if this happens. 
